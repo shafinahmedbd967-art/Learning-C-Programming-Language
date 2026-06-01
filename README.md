@@ -2,7 +2,6 @@
 
 ![Language](https://img.shields.io/badge/Language-C-blue)
 ![Level](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-green)
-![License](https://img.shields.io/badge/License-MIT-yellow)
 
 Welcome to **Learning C Programming Language** — a complete learning resource designed to take you from **C programming beginner to advanced developer**.
 
